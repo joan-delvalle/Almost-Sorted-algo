@@ -1,1 +1,1 @@
-# Almost-Sorted-algo
+# Almost-Sorted-algo It checks whether a given list of numbers can be sorted in ascending order by performing either one swap or one reverse operation. The function almostSorted (currently empty) will include the logic to detect the unsorted portion of the list and print whether it can be fixed — along with the specific operation if possible.
